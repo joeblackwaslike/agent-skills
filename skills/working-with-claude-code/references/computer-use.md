@@ -1,7 +1,7 @@
 ---
 source: "https://code.claude.com/docs/en/computer-use.md"
-fetched_at: "2026-11-23T14:04:20.448Z"
-sha256: "ed52560ef42cf02ab079f0ccd50953084520bc2f34d9e91980cee8366cfb4431"
+fetched_at: "2026-11-30T14:56:26.308Z"
+sha256: "53d76ccc38f3ee363e0c015d5b43c00fc2e3e365b274b165b710903d29cecfc7"
 ---
 
 > ## Documentation Index
@@ -56,7 +56,7 @@ Find `computer-use` in the server list. It shows as disabled.
 
 **2. Enable the server**
 
-Select `computer-use` and choose **Enable**. The setting persists per project, so you only do this once for each project where you want computer use.
+Select `computer-use` and choose **Enable**. The setting persists per project.
 
 **3. Grant macOS permissions**
 

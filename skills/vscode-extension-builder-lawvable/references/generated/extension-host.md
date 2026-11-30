@@ -1,8 +1,8 @@
 ---
 title: "Extension Host"
 source: "https://code.visualstudio.com/api/advanced-topics/extension-host"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "8eb8f4b99d108a34ff0fd718344c6e88924eb78ba06bbdeb0fe2cdd8811af6ea"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "49164e7a3b11e0f82bc4223b78e4b9bafa781186ae24bcf36708f88103efbfcd"
 ---
 
 # Extension Host
@@ -127,4 +127,4 @@ VS Code aims to deliver a stable and high performance editor to users, and misbe
 Additionally, VS Code lets extensions declare their [Activation Events](https://code.visualstudio.com/api/references/activation-events) and loads them lazily. For example, the Markdown extension should only be loaded when a user opens a Markdown file. This makes sure that extensions do not consume unnecessary CPU and memory.
 
  
- 11/18/2026
+ 11/25/2026

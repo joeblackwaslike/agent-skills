@@ -1,7 +1,7 @@
 ---
 source: "https://code.claude.com/docs/en/settings-example.md"
-fetched_at: "2026-11-16T12:28:44.823Z"
-sha256: "cac911d94631e3a20a0b720d43f6f71c3c90af796a2ff823b389e79de82aee51"
+fetched_at: "2026-11-30T14:56:26.308Z"
+sha256: "9b76b3d42abb3cb0a46232ce39a2ee2399022dfb712b4bc08be4442bc20bbdea"
 ---
 
 > ## Documentation Index
@@ -189,7 +189,7 @@ One team's shared settings, committed to the repository so everyone who clones i
 >       "Read(./secrets/**)"
 >     ]
 >   },
->   // Before every Bash command, run a script in the repo that can block it
+>   // Before every Bash tool call, run a script in the repo that can block it
 >   "hooks": {
 >     "PreToolUse": [
 >       {

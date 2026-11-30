@@ -1,7 +1,7 @@
 ---
 source: "https://code.claude.com/docs/en/gitlab-ci-cd.md"
-fetched_at: "2026-11-02T12:02:15.109Z"
-sha256: "0511eaba5a9b283724ccfdd0e421e54491f7a90e0494f7e5df3d5c8d3728a69a"
+fetched_at: "2026-11-30T14:56:26.308Z"
+sha256: "1a1a189b574c688677aeacfb59a79f4003a7f0f5e1b63dafcbf90677180762c6"
 ---
 
 > ## Documentation Index
@@ -41,8 +41,6 @@ Claude Code uses GitLab CI/CD to run AI tasks in isolated jobs and commit result
    * Claude API (SaaS)
    * Amazon Bedrock (IAM-based access, cross-region options)
    * Google Cloud's Agent Platform (GCP-native, Workload Identity Federation)
-
-3. **Sandboxed execution**: Each interaction runs in a container with strict network and filesystem rules. Claude Code enforces workspace-scoped permissions to constrain writes. Every change flows through an MR so reviewers see the diff and approvals still apply.
 
 Pick regional endpoints to reduce latency and meet data-sovereignty requirements while using existing cloud agreements.
 

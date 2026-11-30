@@ -1,8 +1,8 @@
 ---
 title: "Activation Events"
 source: "https://code.visualstudio.com/api/references/activation-events"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "0b0e84583c773151b3e34877cbccfc5e52f2cb5deb0e44644ae4d4c81abfeead"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "4fc1e62e82f714f42f089c9308504ee2cc723b2b906025009e27698428a83b53"
 ---
 
 # Activation Events
@@ -293,7 +293,7 @@ For example, the declaration of `onAuthenticationRequest` below:
 ]
 ```
 
-will cause the extension to be activated when VS Code needs retrieve an `AuthenticationSession` of type `github`.
+will cause the extension to be activated when VS Code needs to retrieve an `AuthenticationSession` of type `github`.
 
 **Note**: Beginning with VS Code 1.74.0, authentication providers contributed by your extension do not require a corresponding `onAuthenticationRequest` activation event declaration for your extension to be activated.
 
@@ -487,4 +487,4 @@ The `*` activation event is emitted and interested extensions will be activated 
 **Note:** An extension **must** export an `activate()` function from its main module and it will be invoked **only once** by VS Code when any of the specified activation events is emitted. Also, an extension **should** export a `deactivate()` function from its main module to perform cleanup tasks on VS Code shutdown. Extension **must** return a Promise from `deactivate()` if the cleanup process is asynchronous. An extension may return `undefined` from `deactivate()` if the cleanup runs synchronously.
 
  
- 11/18/2026
+ 11/25/2026

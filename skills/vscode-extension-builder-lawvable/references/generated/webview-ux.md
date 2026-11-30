@@ -1,8 +1,8 @@
 ---
 title: "Webview UX Guidelines"
 source: "https://code.visualstudio.com/api/ux-guidelines/webviews"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "dac0715954aed0b0e2e78b7cc29321173646460b45304f5ddad207165ddc183c"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "d6d4a1e9ee5ca7eabf044df8be1fbf5e3645d66918030d7c661bc86568ba040b"
 ---
 
 # Webview UX Guidelines
@@ -106,4 +106,4 @@ _This webview view shows content for creating a pull request that uses dropdowns
 - [Webview View extension sample](https://github.com/microsoft/vscode-extension-samples/tree/main/webview-view-sample)
 
  
- 11/18/2026
+ 11/25/2026

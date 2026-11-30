@@ -1,8 +1,8 @@
 ---
 title: "Web Extensions"
 source: "https://code.visualstudio.com/api/extension-guides/web-extensions"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "cd19f23e6079e374ee7464bdc6ef654385c4fb982a703006c1f6bd2cae6ce251"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "aa2ac8184c54398568b12a10a1550baf6cb1f4fbc942d20956a7f2874802dd74"
 ---
 
 # Web Extensions
@@ -265,7 +265,7 @@ There are currently three ways to test a web extension before publishing it to t
 
 - Use the [@vscode/test-web](https://github.com/microsoft/vscode-test-web) node module to open a browser containing VS Code for the Web including your extension, served from a local server.
 
-- [Sideload](https://code.visualstudio.com/api/extension-guides/web-extensions#test-your-web-extension-in-vscode.dev) your extension onto [vscode.dev](https://vscode.dev) to see your extension in the actual environment.
+- [Sideload](https://code.visualstudio.com/api/extension-guides/web-extensions#test-your-web-extension-in-vscodedev) your extension onto [vscode.dev](https://vscode.dev) to see your extension in the actual environment.
 
 ### Test your web extension in VS Code running on desktop
 
@@ -630,7 +630,7 @@ If an extension wants to provide a debugger or terminal that also work in the we
 
 If you want to use esbuild instead of webpack, do the following:
 
-Add a `esbuild.js` build script:
+Add an `esbuild.js` build script:
 
 
 ```
@@ -874,4 +874,4 @@ export function run(): Promise&#x3C;void> {
 - [lsp-web-extension-sample](https://github.com/microsoft/vscode-extension-samples/tree/main/lsp-web-extension-sample)
 
  
- 11/18/2026
+ 11/25/2026

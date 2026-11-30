@@ -1,8 +1,8 @@
 ---
 title: "Contribution Points"
 source: "https://code.visualstudio.com/api/references/contribution-points"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "300c6f73aeaa5ee1c356999b362359d8245558178ba17bc94e817fe75eaf8880"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "90b1e8ac65e9999c3b513a726fc90022e1f438fece9f3b548dbe23a6e03e140f"
 ---
 
 # Contribution Points
@@ -86,6 +86,8 @@ Copy as Markdown
 - [languageModelTools](https://code.visualstudio.com/api/references/contribution-points#contributes.languageModelTools)
 
 - [localizations](https://code.visualstudio.com/api/references/contribution-points#contributes.localizations)
+
+- [mcpServerDefinitionProviders](https://code.visualstudio.com/api/references/contribution-points#contributes.mcpServerDefinitionProviders)
 
 - [menus](https://code.visualstudio.com/api/references/contribution-points#contributes.menus)
 
@@ -660,7 +662,7 @@ and `uri`
 
 Not supported in the configuration section are:
 
-- `$ref` and `definition`: The configuration schemas needs to be self-contained and cannot make assumptions how the aggregated settings JSON schema document looks like.
+- `$ref` and `definition`: The configuration schemas need to be self-contained and cannot make assumptions about what the aggregated settings JSON schema document looks like.
 
 For more details on these and other features, see the [JSON Schema Reference](https://json-schema.org/overview/what-is-jsonschema).
 
@@ -1356,6 +1358,36 @@ Each entry in the `localizations` array supports the following properties:
 
 - `path` - Relative path to the JSON file containing the translations for the language.
 
+## contributes.mcpServerDefinitionProviders
+
+Contribute Model Context Protocol (MCP) server definition providers. Define each provider collection in `contributes.mcpServerDefinitionProviders`, then register its implementation with `vscode.lm.registerMcpServerDefinitionProvider` in your extension activation.
+
+Here is an example `mcpServerDefinitionProviders` contribution:
+
+
+```
+{
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "exampleProvider",
+        "label": "Example MCP Server Provider"
+      }
+    ]
+  }
+}
+```
+
+Each entry in the `mcpServerDefinitionProviders` array supports the following properties:
+
+- `id` - (required) Unique identifier for the MCP server collection, matching the ID passed to `vscode.lm.registerMcpServerDefinitionProvider`.
+
+- `label` - (required) Human-readable display name for the collection.
+
+- `when` - (optional) A [when clause](https://code.visualstudio.com/api/references/when-clause-contexts) controlling when the collection is enabled.
+
+See the [MCP extension guide](https://code.visualstudio.com/api/extension-guides/ai/mcp#register-an-mcp-server-in-your-extension) for implementation details.
+
 ## contributes.menus
 
 Contribute a menu item for a command to the editor or Explorer. The menu item definition contains the command that should be invoked when selected and the condition under which the item should show. The latter is defined with the `when` clause, which uses the key bindings [when clause contexts](https://code.visualstudio.com/api/references/when-clause-contexts).
@@ -1516,6 +1548,7 @@ Here's a command menu item:
 }
 ```
 
+The `resourceLangId == markdown` condition matches the language of the editor's resource, so this menu item applies to Markdown source files. It does not identify a Markdown preview webview. To add an action to a webview panel's title, use `activeWebviewPanelId`; see [Editor title actions in the Webview guide](https://code.visualstudio.com/api/extension-guides/webview#editor-title-actions).
 
 Similarly, here's a command menu item added to a particular view. The example below contributes to an arbitrary view like the terminal:
 
@@ -2351,7 +2384,7 @@ SVGs are recommended for images given their ability to scale and their support f
 
 ### Completion events
 
-By default, if no `completionEvents` events are provided, the step will be checked off when any of it's buttons are clicked, or if the step has no buttons, when it is opened. If finer control is required, a list of `completionEvents` can be provided.
+By default, if no `completionEvents` events are provided, the step will be checked off when any of its buttons are clicked, or if the step has no buttons, when it is opened. If finer control is required, a list of `completionEvents` can be provided.
 
 Available completion events include:
 
@@ -2370,4 +2403,4 @@ Available completion events include:
 Once a step has been checked off, it will remain checked off until the user explicitly unchecks the step or resets their progress (via the **Getting Started: Reset Progress** command).
 
  
- 11/18/2026
+ 11/25/2026

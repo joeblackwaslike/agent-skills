@@ -1,7 +1,7 @@
 ---
 source: "https://raw.githubusercontent.com/octokit/graphql.js/main/README.md"
-fetched_at: "2026-06-15T17:31:37.352Z"
-sha256: "ed1b8d99cf9c30f99565d5e87f94d289618b2e3b08057196873a8ca9b081786d"
+fetched_at: "2026-11-30T14:55:53.379Z"
+sha256: "45fa9cdba0f99f9c04903cfb0011b104d07c6d5dd8a570b3ef1d752e6ab151da"
 ---
 
 # graphql.js
@@ -172,7 +172,7 @@ const { repository } = await graphql(
 ### Pass query together with headers and variables
 
 ```js
-import { graphql } from("@octokit/graphql");
+import { graphql } from "@octokit/graphql";
 const { repository } = await graphql({
   query: `query lastIssues($owner: String!, $repo: String!, $num: Int = 3) {
     repository(owner: $owner, name: $repo) {
@@ -197,13 +197,13 @@ const { repository } = await graphql({
 
 ```js
 import { graphql } from "@octokit/graphql";
-graphql = graphql.defaults({
+const graphqlWithAuth = graphql.defaults({
   baseUrl: "https://github-enterprise.acme-inc.com/api",
   headers: {
     authorization: `token secret123`,
   },
 });
-const { repository } = await graphql(`
+const { repository } = await graphqlWithAuth(`
   {
     repository(owner: "acme-project", name: "acme-repo") {
       issues(last: 3) {
@@ -273,7 +273,7 @@ All errors can be accessed at `error.errors`. `error.request` has the request op
 
 ```js
 import { graphql, GraphqlResponseError } from "@octokit/graphql";
-graphql = graphql.defaults({
+const graphqlWithAuth = graphql.defaults({
   headers: {
     authorization: `token secret123`,
   },
@@ -285,7 +285,7 @@ const query = `{
 }`;
 
 try {
-  const result = await graphql(query);
+  const result = await graphqlWithAuth(query);
 } catch (error) {
   if (error instanceof GraphqlResponseError) {
     // do something with the error, allowing you to detect a graphql response error,
@@ -320,7 +320,7 @@ A GraphQL query may respond with partial data accompanied by errors. In this cas
 
 ```js
 import { graphql } from "@octokit/graphql";
-graphql = graphql.defaults({
+const graphqlWithAuth = graphql.defaults({
   headers: {
     authorization: `token secret123`,
   },
@@ -343,7 +343,7 @@ const query = `{
 }`;
 
 try {
-  const result = await graphql(query);
+  const result = await graphqlWithAuth(query);
 } catch (error) {
   // server responds with
   // {

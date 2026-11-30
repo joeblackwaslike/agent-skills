@@ -1,6 +1,6 @@
 ---
 source: "https://code.claude.com/docs/en/security.md"
-fetched_at: "2026-11-23T14:04:20.448Z"
+fetched_at: "2026-11-30T14:56:26.308Z"
 sha256: "a44c9ab734acc714b4bba44111e354cdd63833d29f7f4321ffccfef6e56aa634"
 ---
 

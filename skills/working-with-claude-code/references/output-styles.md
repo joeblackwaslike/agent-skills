@@ -1,7 +1,7 @@
 ---
 source: "https://code.claude.com/docs/en/output-styles.md"
-fetched_at: "2026-11-02T12:02:15.109Z"
-sha256: "74bc7dfd0e61dc4a2cd5ffaca349f40702b49c33f9fba7cb4334b1d623a1bda1"
+fetched_at: "2026-11-30T14:56:26.308Z"
+sha256: "f0c92eedfe97af1437b0238b8988b3ee54541a6afe9e986f01df49e9ac623969"
 ---
 
 > ## Documentation Index
@@ -56,7 +56,7 @@ Switching to the Proactive style doesn't change your [permission mode](https://c
 
 ### Concise
 
-In the Concise style, the first sentence of a response states what happened or what the answer is. Claude leaves out the lead-in, the step-by-step narration, and the closing recap, and answers a simple question in one to three sentences. It does the engineering work as thoroughly as in the Default style. Requires Claude Code v2.1.237 or later.
+In the Concise style, the first sentence of a response states what happened or what the answer is. Claude leaves out the lead-in, the step-by-step narration, and the closing recap, and answers a simple question in one to three sentences. It does the engineering work as thoroughly as in the Default style.
 
 Claude still writes at full length in these cases:
 
@@ -65,7 +65,7 @@ Claude still writes at full length in these cases:
 
 ### Explanatory
 
-In the Explanatory style, Claude does the task the way it does in the Default style and adds short explanations of why it made the choices it made. Each explanation appears in the conversation, before or after the code it's about, in a block labeled `Insight`. The explanations aren't written into your files as comments.
+In the Explanatory style, Claude does the task the way it does in the Default style and adds short explanations of why it made the choices it made. Each explanation appears in the conversation, before or after the code it's about, in a block labeled `Insight`.
 
 An `Insight` block carries two or three points about your codebase or the code Claude wrote, such as this one after adding an API endpoint:
 
@@ -170,7 +170,7 @@ Configure an output style with YAML [frontmatter](https://code.claude.com/docs/e
 | `name` | No | Name of the output style, shown in the `/config` picker. Default: the file name |
 | `description` | No | Description of the output style, shown in the `/config` picker |
 | `keep-coding-instructions` | No | Set to `true` to keep Claude Code's section of built-in software engineering instructions, which only the full system prompt includes, alongside your style. See [How output styles work](#how-output-styles-work). Default: `false` |
-| `force-for-plugin` | No | Plugin output styles only. Set to `true` to apply this style automatically whenever the plugin is enabled, without requiring users to select it. Overrides the user's `outputStyle` setting. If multiple enabled plugins set this, Claude Code uses the first one loaded. Default: `false` |
+| `force-for-plugin` | No | Plugin output styles only. Set to `true` to apply this style automatically whenever the plugin is enabled. Overrides the user's `outputStyle` setting. If multiple enabled plugins set this, Claude Code uses the first one loaded. Default: `false` |
 
 ## Choose between an output style and other features
 

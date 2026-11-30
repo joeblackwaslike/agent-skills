@@ -1,8 +1,8 @@
 ---
 title: "Extension Anatomy"
 source: "https://code.visualstudio.com/api/get-started/extension-anatomy"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "9e35ecbc4fcf472998dfb9253d4d689dea15ef761c60ab8bbb03ef97c9621138"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "84a089d1c2f8b7ea43099753013380293d438f578bd25f4d9e4d01d0f18087cf"
 ---
 
 # Extension Anatomy
@@ -180,4 +180,4 @@ export function deactivate() {}
 
 
  
- 11/18/2026
+ 11/25/2026

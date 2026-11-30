@@ -1,8 +1,8 @@
 ---
 title: "Testing Extensions"
 source: "https://code.visualstudio.com/api/working-with-extensions/testing-extension"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "dfad240f1b752de5a3dca082c0ecd0c0fa7c61a3d78d0622c0d10d8b6b606a4c"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "6d9f6b855584d2b74028918cfeec99a7be688610669b54cf350ac9d76deedeb2"
 ---
 
 # Testing Extensions
@@ -533,4 +533,4 @@ For more information on how to declare trust requirements in your extension mani
 - [Workspace Trust Extension Guide](https://code.visualstudio.com/api/extension-guides/workspace-trust) - Learn how to declare and handle workspace trust in your extension.
 
  
- 11/18/2026
+ 11/25/2026

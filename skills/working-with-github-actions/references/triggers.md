@@ -1,7 +1,7 @@
 ---
 source: "https://raw.githubusercontent.com/github/docs/main/content/actions/reference/workflows-and-actions/events-that-trigger-workflows.md"
-fetched_at: "2026-11-23T14:14:54.057Z"
-sha256: "02c0d1e2ad3e50111713d8e9c70b22610fed097d9146b08b41e6a828331ef599"
+fetched_at: "2026-11-30T15:04:50.953Z"
+sha256: "6ec515f643a8a2bb0385eff32b231d57dec7be5afc7d82b1d5ef0f87f14539fa"
 ---
 
 ## About events that trigger workflows
@@ -338,9 +338,9 @@ on:
 {% ifversion issue-status-webhooks %}
 
 > [!NOTE]
-> {% data reusables.issues.issue-statuses-preview %}
+> {% data reusables.issues.issue-status-webhooks-preview %}
 
-You can also run a workflow when the status of an issue changes. A workflow that uses the `status_changed` activity type runs whenever an issue's status changes, including when an issue is created, closed, or reopened. In the workflow, the following properties of the `github.event` context describe the change.
+You can also run a workflow when the status of an issue changes. A workflow that uses the `status_changed` activity type runs whenever an issue's status changes. This includes status changes caused by creating, closing, reopening, or assigning an issue, or by changes to a linked pull request. In the workflow, the following properties of the `github.event` context describe the change.
 
 * `github.event.status` contains the status the issue changed to.
 * `github.event.changes.status.from` contains the previous status, or `null` if the issue didn't have one.
@@ -350,8 +350,6 @@ For more information, see [AUTOTITLE](/issues/tracking-your-work-with-issues/usi
 
 > [!IMPORTANT]
 > {% data reusables.issues.status-changed-workflows-without-types %}
-
-{% data reusables.issues.status-changed-editor-validation %}
 
 To match one status, use its ID. You can find the ID of a status in the `status` object of a `status_changed` payload. For example, if the ID of the In review status is `8`, the following workflow runs when an issue moves to In review.
 

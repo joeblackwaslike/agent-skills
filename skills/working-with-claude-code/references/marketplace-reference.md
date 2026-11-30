@@ -1,7 +1,7 @@
 ---
 source: "https://code.claude.com/docs/en/plugins/marketplace-reference.md"
-fetched_at: "2026-11-23T14:04:20.448Z"
-sha256: "e4549a3fb8c2895ffef977a76e907d6dda7270f68b7907ac712d91c8186a8004"
+fetched_at: "2026-11-30T14:56:26.308Z"
+sha256: "d18f68d10a07a5503ba52d48dd4aa542498bb2541a5c41ada3ba4b8c692b14ad"
 ---
 
 > ## Documentation Index
@@ -10,7 +10,7 @@ sha256: "e4549a3fb8c2895ffef977a76e907d6dda7270f68b7907ac712d91c8186a8004"
 
 # Marketplace reference
 
-> Complete reference for marketplace.json fields, plugin entries, and the plugin and marketplace source objects, with where each is valid.
+> Reference for marketplace.json fields, plugin entries, and the plugin and marketplace source objects, with where each is valid.
 
 `marketplace.json` is the file that defines a plugin marketplace. It contains the marketplace's name, its owner, and one entry per plugin. Each entry's plugin source says where Claude Code fetches that plugin from.
 
@@ -73,7 +73,7 @@ The table lists every key Claude Code reads from `marketplace.json`. `name`, `ow
 | `description` | string | Marketplace description shown to users. `claude plugin validate` warns when it's missing |
 | `version` | string | Marketplace manifest version |
 | `metadata.description`, `metadata.version` | string | Alternate location for `description` and `version` |
-| `metadata.pluginRoot` | string | Directory that bare plugin source names resolve under. See [Relative path plugin source](#relative-path-plugin-source). Requires Claude Code v2.1.239 or later |
+| `metadata.pluginRoot` | string | Directory that bare plugin source names resolve under. See [Relative path plugin source](#relative-path-plugin-source) |
 | `forceRemoveDeletedPlugins` | boolean | When `true`, a plugin you remove from `plugins` is uninstalled on users' machines. See [Host and maintain a marketplace](https://code.claude.com/docs/en/plugins/host-marketplace.md) |
 | `allowCrossMarketplaceDependenciesOn` | array of strings | Marketplace names whose plugins may be installed as dependencies of this marketplace's plugins. When you install a plugin, only the list in that plugin's own marketplace applies, for its whole dependency chain. See [Plugin dependencies](https://code.claude.com/docs/en/plugins/dependencies.md) |
 | `renames` | object | Map from a former plugin `name` to its current name, or to `null` for a plugin you removed. See [Host and maintain a marketplace](https://code.claude.com/docs/en/plugins/host-marketplace.md) |
@@ -210,13 +210,13 @@ To keep a submodule your plugins don't use out of the clone, see [Keep unused su
 
 #### Bare names under pluginRoot
 
-A bare name is a single directory name with no `/`, such as `"formatter"`. To write bare names instead of `./` paths, set [`metadata.pluginRoot`](#top-level-fields) to the directory they resolve under. With `"pluginRoot": "./plugins"`, `"source": "formatter"` resolves to `./plugins/formatter`. Requires Claude Code v2.1.239 or later.
+A bare name is a single directory name with no `/`, such as `"formatter"`. To write bare names instead of `./` paths, set [`metadata.pluginRoot`](#top-level-fields) to the directory they resolve under. With `"pluginRoot": "./plugins"`, `"source": "formatter"` resolves to `./plugins/formatter`.
 
 `metadata.pluginRoot` has these limits:
 
 * It must itself be a relative path inside the marketplace.
 * It has no effect on a source that already starts with `./`.
-* A source that contains a `/`, such as `team-a/formatter`, isn't a bare name and still needs the `./` prefix, even when `metadata.pluginRoot` is set.
+* A source that contains a `/`, such as `team-a/formatter`, isn't a bare name and still needs the `./` prefix.
 
 ### github plugin source
 
@@ -268,7 +268,7 @@ A bare name is a single directory name with no `/`, such as `"formatter"`. To wr
 
 An `npm` source takes these fields:
 
-* `package`: a registry package name such as `@your-org/formatter`, a name with a version appended such as `@your-org/formatter@2.0.0`, or an `https` link to the package's tarball file
+* `package`: a registry package name such as `@<SCOPE>/<NAME>`, a name with a version appended such as `@<SCOPE>/<NAME>@2.0.0`, or an `https` link to the package's tarball file
 * `version`: a version, a semver range, or a dist-tag, used when `package` is a package name with no version appended. Omit it to fetch `latest`
 * `registry`: a registry URL for a package that isn't on the default registry
 
@@ -287,7 +287,7 @@ The `registry` URL must use `https` unless it is the installing user's own defau
   "name": "formatter",
   "source": {
     "source": "npm",
-    "package": "@your-org/formatter",
+    "package": "@<SCOPE>/<NAME>",
     "version": "^2.0.0",
     "registry": "https://npm.example.com"
   }

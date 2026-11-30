@@ -1,8 +1,8 @@
 ---
 title: "Language Model API"
 source: "https://code.visualstudio.com/api/extension-guides/language-model"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "3d0341e47f4f2493ede476cb4dc8bbafa559cb7eb7064a91b4f579084bfe4e5e"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "60e58fd5844dad982b6586ba12e58f3e7f33f432b9eda0dd4214bdbc320b4e22"
 ---
 
 # Language Model API
@@ -112,7 +112,7 @@ Once you've built the prompt, select the language model by using the [selectChat
 
 To select the language model, you can specify the following properties: `vendor`, `id`, `family`, or `version`. Use these properties to either broadly match all models of a given vendor or family, or select one specific model by its ID. Learn more about these properties in the [API reference](https://code.visualstudio.com/api/references/vscode-api#LanguageModelChat).
 
-**Note**: Currently, `gpt-4o`, `gpt-4o-mini`, `o1`, `o1-mini`, `claude-3.5-sonnet` are supported for the language model family. If you are unsure what model to use, we recommend `gpt-4o` for it's performance and quality. For interactions directly in the editor, we recommend `gpt-4o-mini` for it's performance.
+**Note**: Currently, `gpt-4o`, `gpt-4o-mini`, `o1`, `o1-mini`, `claude-3.5-sonnet` are supported for the language model family. If you are unsure what model to use, we recommend `gpt-4o` for its performance and quality. For interactions directly in the editor, we recommend `gpt-4o-mini` for its performance.
 
 If there are no models that match the specified criteria, the `selectChatModels` method returns an empty array. Your extension must appropriately handle this case.
 
@@ -298,4 +298,4 @@ Once you have created your AI extension, you can publish your extension to the V
 - [Build a VS Code chat extension](https://code.visualstudio.com/api/extension-guides/ai/chat)
 
  
- 11/18/2026
+ 11/25/2026

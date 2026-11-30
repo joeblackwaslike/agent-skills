@@ -1,7 +1,7 @@
 ---
 source: "https://code.claude.com/docs/en/keybindings.md"
-fetched_at: "2026-11-23T14:04:20.448Z"
-sha256: "cd004eb4b6c602dc2074a7c89422d3d6bf012c7f637e1d38b888ac3a13d642b3"
+fetched_at: "2026-11-30T14:56:26.308Z"
+sha256: "a5ed233af9fa797026db32444c035edaf1bac2df458c70e3915a549d54d248b6"
 ---
 
 > ## Documentation Index
@@ -699,7 +699,7 @@ When you enable vim mode with the Editor mode setting in `/config`, keybindings 
 * In vim NORMAL mode, `?` shows the help menu (vim behavior)
 * In vim NORMAL mode, `/` opens history search, the same as Ctrl+R in standard mode
 
-In the `Other` row of a question Claude asks, Escape doesn't cancel the question right away in vim mode. Except in [screen reader mode](https://code.claude.com/docs/en/accessibility.md), the row starts in INSERT mode each time you focus it. When you press Escape in the `Other` row, the row switches to NORMAL mode or drops a half-typed vim command, and the question stays open. Press Escape again in NORMAL mode to cancel the question.
+In the `Other` row of a question Claude asks, Escape doesn't cancel the question right away in vim mode. Except in [screen reader mode](https://code.claude.com/docs/en/accessibility.md), the row starts in INSERT mode each time you focus it. When you press Escape in the `Other` row, the row switches to NORMAL mode or drops a half-typed vim command. Press Escape again in NORMAL mode to cancel the question.
 
 ### Cancel a question with one key press
 

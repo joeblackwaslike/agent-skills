@@ -1,7 +1,7 @@
 ---
 source: "https://raw.githubusercontent.com/github/docs/main/content/issues/tracking-your-work-with-issues/using-issues/assigning-issues-and-pull-requests-to-other-github-users.md"
-fetched_at: "2026-07-13T06:58:22.643Z"
-sha256: "c1c9da0ecddfa3039bc964450d5a3f4bf032e5d55bd33629957c71a82c5d1881"
+fetched_at: "2026-11-30T15:05:15.978Z"
+sha256: "6953dfa06f356ea7758636e1393d005bab15bb9e597f21e431bdcf69a8407eb3"
 ---
 
 ## About issue and pull request assignees
@@ -15,6 +15,12 @@ You may also be able to assign {% data variables.product.prodname_copilot_short 
 {% endif %}
 
 Both issues and pull requests support up to 10 assignees.
+
+{% ifversion issue-statuses %}
+
+Assigning someone to an issue can also change its status, for example from Backlog to Todo. For more information, see [AUTOTITLE](/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses#automatic-status-changes).
+
+{% endif %}
 
 ## Assigning an individual issue or pull request
 

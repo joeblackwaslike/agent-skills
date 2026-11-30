@@ -2,7 +2,7 @@
 
 Latest release versions for commonly used GitHub Actions.
 Auto-updated by `scripts/update_docs.js` — do not edit manually.
-Last updated: 2026-11-23
+Last updated: 2026-11-30
 
 ## GitHub Official
 
@@ -41,7 +41,7 @@ Last updated: 2026-11-23
 
 | Action | Latest tag | Pin usage |
 |--------|-----------|-----------|
-| `aws-actions/configure-aws-credentials` | `v6.3.0` | `uses: aws-actions/configure-aws-credentials@v6.3.0` |
+| `aws-actions/configure-aws-credentials` | `v6.3.1` | `uses: aws-actions/configure-aws-credentials@v6.3.1` |
 | `aws-actions/amazon-ecr-login` | `v2.2.0` | `uses: aws-actions/amazon-ecr-login@v2.2.0` |
 | `google-github-actions/auth` | `v3` | `uses: google-github-actions/auth@v3` |
 | `google-github-actions/setup-gcloud` | `v3.0.1` | `uses: google-github-actions/setup-gcloud@v3.0.1` |
@@ -52,7 +52,7 @@ Last updated: 2026-11-23
 | Action | Latest tag | Pin usage |
 |--------|-----------|-----------|
 | `googleapis/release-please-action` | `v5.0.0` | `uses: googleapis/release-please-action@v5.0.0` |
-| `softprops/action-gh-release` | `v3.0.4` | `uses: softprops/action-gh-release@v3.0.4` |
+| `softprops/action-gh-release` | `v3.0.5` | `uses: softprops/action-gh-release@v3.0.5` |
 | `peaceiris/actions-gh-pages` | `v4.1.0` | `uses: peaceiris/actions-gh-pages@v4.1.0` |
 
 ## Code Quality
@@ -60,7 +60,7 @@ Last updated: 2026-11-23
 | Action | Latest tag | Pin usage |
 |--------|-----------|-----------|
 | `codecov/codecov-action` | `v7.1.1` | `uses: codecov/codecov-action@v7.1.1` |
-| `github/codeql-action/init` | `codeql-bundle-v2.27.5` | `uses: github/codeql-action/init@codeql-bundle-v2.27.5` |
+| `github/codeql-action/init` | `codeql-bundle-v2.27.6` | `uses: github/codeql-action/init@codeql-bundle-v2.27.6` |
 | `dependabot/fetch-metadata` | `v3.1.0` | `uses: dependabot/fetch-metadata@v3.1.0` |
 
 ## Pinning to SHA (recommended for production)

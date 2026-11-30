@@ -1,8 +1,8 @@
 ---
 title: "Publishing Extensions"
 source: "https://code.visualstudio.com/api/working-with-extensions/publishing-extension"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "ea74d567bce4c810ba0643a06ea271e919d4700783f9f602115ee154dc44eb40"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "ba73d7e8d2d1d0f9c58b23129c2c91a369ea50db3142473e6ed744f1553ce37d"
 ---
 
 # Publishing Extensions
@@ -120,10 +120,10 @@ CI/CD provider
 Secure publishing method
 
 GitHub Actions
-[Publish with GitHub Actions and Trusted Publishing](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#publish-with-github-actions-and-trusted-publishing).
+Publish with GitHub Actions and Trusted Publishing (see below).
 
 Azure Pipelines
-[Publish from Azure Pipelines with Microsoft Entra ID.](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#publish-from-azure-pipelines-with-microsoft-entra-id)
+Publish from Azure Pipelines with Microsoft Entra ID (see below).
 
 Other CI/CD providers
 Marketplace Trusted Publishing isn't supported.
@@ -320,7 +320,7 @@ To create a publisher:
 Go to the [Visual Studio Marketplace publisher management page](https://marketplace.visualstudio.com/manage).
 
 - 
-Log in with the same Microsoft account you used to create the [Personal Access Token](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#get-a-personal-access-token) in the previous section.
+Log in with your Microsoft account. If you use a [Personal Access Token](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#publish-an-extension-using-personal-access-tokens-not-recommended), sign in with the same account that created it.
 
 - 
 Click **Create publisher** in the pane on the left.
@@ -631,7 +631,7 @@ Follow the instructions to add the TXT record to your domain's DNS configuration
 - 
 Select **Verify** in the dialog window to validate that the TXT record has been successfully added.
 
-Once your TXT record has been validated, the Marketplace team will review your request and let you know the result within 5 business days. The validation includes, but is not limited to: domain, website and extensions [prerequisites for track record](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#prerequisites), content eligibility, legitimacy, trust and positive reputation.
+Once your TXT record has been validated, the Marketplace team will review your request and let you know the result within 5 business days. The validation includes, but is not limited to: domain, website and extensions [prerequisites for track record](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#verify-a-publisher), content eligibility, legitimacy, trust and positive reputation.
 
 If validation is passed, you will see the corresponding badge next to your publisher name in the Visual Studio Marketplace publisher management page:
 
@@ -655,7 +655,7 @@ Eligible domains meet the following criteria:
 
 ### Extension pricing label
 
-You can opt-in to show a pricing label on your extension's Marketplace page to indicate that it is `Free` or `Free Trial`.
+You can opt in to show a pricing label on your extension's Marketplace page to indicate that it is `Free` or `Free Trial`.
 
 To show a pricing label, add the `pricing` property to your `package.json`. For example:
 
@@ -677,7 +677,7 @@ Allowed values are: `Free` and `Trial` (case-sensitive). When the `pricing` prop
 
 ### Extension Sponsor
 
-You can opt-in to sponsorship to give your users a way to support your work.
+You can opt in to sponsorship to give your users a way to support your work.
 
 To show a sponsor link, add the `sponsor` property to your `package.json`. For example:
 
@@ -775,7 +775,7 @@ Starting with version `1.61.0`, VS Code looks for the extension package that mat
 
 Platform-specific extensions are useful if your extension has platform-specific libraries or dependencies, so you can control the exact binaries that are included in a platform package. A common use case is the use of **native node modules**.
 
-Platform-specific extensions are published as separate packages containing platform-specific content. You can specify the target platform by passing the [--target flag](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#publishing). If you don't pass this flag, that package will be used as a fallback for all platforms that have no platform-specific package.
+Platform-specific extensions are published as separate packages containing platform-specific content. You can specify the target platform by passing the `--target` flag, as shown below. If you don't pass this flag, that package will be used as a fallback for all platforms that have no platform-specific package.
 
 The currently available platforms are: `win32-x64`, `win32-arm64`, `linux-x64`, `linux-arm64`, `linux-armhf`, `alpine-x64`, `alpine-arm64`, `darwin-x64`, `darwin-arm64` and `web`.
 
@@ -902,4 +902,4 @@ You can either use npm or yarn v1 to manage your extension's dependencies.
 You can reach out to the VS Marketplace support team by signing in at [Manage Publishers & Extensions](https://marketplace.visualstudio.com/manage) and clicking on the ‘Contact Microsoft’ link at the top right.
 
  
- 11/18/2026
+ 11/25/2026

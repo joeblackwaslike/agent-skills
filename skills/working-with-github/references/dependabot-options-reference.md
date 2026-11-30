@@ -1,7 +1,7 @@
 ---
 source: "https://raw.githubusercontent.com/github/docs/main/content/code-security/reference/supply-chain-security/dependabot-options-reference.md"
-fetched_at: "2026-11-09T12:39:02.495Z"
-sha256: "414b68fa8ff7ab30e54471a063789cbac70758d21083fd254a4d78f8e8c674b0"
+fetched_at: "2026-11-30T15:05:15.978Z"
+sha256: "662111b8a9012ffc66450762858ef29923b431edce7dbd03a682d36fea12e15e"
 ---
 
 This article provides reference information for the configuration options available in the `dependabot.yml` file. Use these options to customize how {% data variables.product.prodname_dependabot %} monitors package ecosystems, schedules updates, and creates pull requests. For an overview of the `dependabot.yml` file and how it works, see [AUTOTITLE](/code-security/concepts/supply-chain-security/about-the-dependabot-yml-file).
@@ -917,7 +917,7 @@ In this example, {% data variables.product.prodname_dependabot %} will ignore th
 
 ## `vendor` {% octicon "versions" aria-label="Version updates" height="24" %} {% octicon "shield-check" aria-label="Security updates" height="24" %}
 
-Supported by: `bundler` and `gomod` only.
+Supported by: `bundler` only. Vendored modules are automatically detected for `gomod`.
 
 Tell {% data variables.product.prodname_dependabot %} to maintain your vendored dependencies as well as the dependencies defined by manifest files. A dependency is described as "vendored" or "cached" when you store the code within your repository, see [`bundle cache` documentation](https://bundler.io/man/bundle-cache.1.html) and [`go mod vendor` documentation](https://golang.org/ref/mod#go-mod-vendor).
 

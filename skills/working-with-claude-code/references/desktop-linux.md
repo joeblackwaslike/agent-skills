@@ -1,7 +1,7 @@
 ---
 source: "https://code.claude.com/docs/en/desktop-linux.md"
-fetched_at: "2026-11-23T14:04:20.448Z"
-sha256: "0d2ec3185c9cd9f49c37bba7153f7cc06dedd7ec06d80c4e67d55e843df45be7"
+fetched_at: "2026-11-30T14:56:26.308Z"
+sha256: "020c448073312b8dff5d62c449a76b7f847ea7c1f80ec44cadc51fdef8d11ca7"
 ---
 
 > ## Documentation Index
@@ -171,6 +171,6 @@ If Cowork shows one of these messages, fix the requirement it names, then restar
 * **Computer Use**: [app and screen control](https://code.claude.com/docs/en/desktop.md#let-claude-use-your-computer) isn't available on Linux.
 * **Dictation**: voice input isn't available in the Linux desktop app. Use [voice dictation](https://code.claude.com/docs/en/voice-dictation.md) in the CLI instead.
 * **Quick Entry global hotkey**: works on X11. On native Wayland it requires your desktop environment's GlobalShortcuts portal.
-* **Fedora and RHEL**: only Debian-based distributions are supported today. Support for additional distributions is coming in the future.
+* **Fedora and RHEL**: only Debian-based distributions are supported today.
 
 For anything not yet available in the desktop app, the [CLI](https://code.claude.com/docs/en/quickstart.md) runs the same Claude Code engine and supports a wider range of Linux distributions; see the [system requirements](https://code.claude.com/docs/en/setup.md#system-requirements).

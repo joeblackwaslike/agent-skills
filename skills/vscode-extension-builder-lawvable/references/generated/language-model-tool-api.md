@@ -1,8 +1,8 @@
 ---
 title: "Language Model Tool API"
 source: "https://code.visualstudio.com/api/extension-guides/tools"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "88dbd92701907b9e0b913bb8a6769706c70c1f18c4767d8abd36151788aa9982"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "becc2deeabe1ea9d862c9bf5af2051b6fec5027ee4c7f5a9eabb910611d94902"
 ---
 
 # Language Model Tool API
@@ -380,4 +380,4 @@ Get more best practices for creating tools in the [OpenAI documentation](https:/
 - [Use MCP tools in agent mode](https://code.visualstudio.com/docs/agent-customization/mcp-servers)
 
  
- 11/18/2026
+ 11/25/2026

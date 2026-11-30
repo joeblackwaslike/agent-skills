@@ -1,7 +1,7 @@
 ---
 source: "https://code.claude.com/docs/en/plugins/loading.md"
-fetched_at: "2026-11-23T14:04:20.448Z"
-sha256: "58ad355ffc70c699c61b94c879226c168c83f9d452087095f6d9ee0c471f9c45"
+fetched_at: "2026-11-30T14:56:26.308Z"
+sha256: "c5b2e5677ba0d322cea98e825b916f6685d08b3c9a7fdbb9044aac156fa0052e"
 ---
 
 > ## Documentation Index
@@ -120,9 +120,10 @@ In terminal sessions, a synced plugin's skills, agents, hooks, MCP servers, and 
 
 For the components Cowork loads, see the [component support table](https://claude.com/docs/plugins/platform-support#compare-component-support-by-app) on claude.com.
 
-Synced plugins load in Cowork sessions and in terminal sessions where you sign in with your claude.ai account:
+Synced plugins load in Cowork sessions, cloud sessions, and terminal sessions where you sign in with your claude.ai account:
 
 * **[Cowork](https://claude.com/product/cowork)**: Claude Code downloads them into the session's own environment when the session starts
+* **[Cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web.md)**: they download when you start a session or Claude starts a thread in your [project](https://code.claude.com/docs/en/claude-projects.md). For a self-hosted environment, see [what differs on Amazon Bedrock or Google Cloud's Agent Platform](https://code.claude.com/docs/en/self-hosted-environments-configuration.md#what-differs-from-sessions-on-the-anthropic-api)
 * **Terminal sessions**: each time you start Claude Code, it syncs once in the background, downloading new and updated plugins and removing the ones that you or your organization turned off. Syncing in terminal sessions requires Claude Code v2.1.273 or later
 
 #### Sync timing in cloud Cowork sessions
@@ -205,7 +206,7 @@ By default, a plugin enabled only in your project's `.claude/settings.json` does
 
 > [!NOTE]
 >
-> If the marketplace isn't on your machine yet, [add it](https://code.claude.com/docs/en/plugins/install.md#add-a-marketplace) before you install. Find its source in the `extraKnownMarketplaces` setting of `.claude/settings.json`, or ask your maintainer.
+> If the marketplace isn't on your machine yet, [add it](https://code.claude.com/docs/en/plugins/install.md#add-a-marketplace) before you install. Find its source in the `extraKnownMarketplaces` setting of `.claude/settings.json`, or ask the project's maintainer.
 
 To install, run this in a shell from the project, using the plugin's key in `enabledPlugins`:
 

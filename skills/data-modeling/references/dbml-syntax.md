@@ -1,7 +1,7 @@
 ---
 source: "https://raw.githubusercontent.com/holistics/dbml/master/dbml-homepage/docs/docs.md"
-fetched_at: "2026-11-14T05:03:45.487Z"
-sha256: "dd32d6d1c34eac7b0c058677f5416040122526fa6300f508a04cc3fc4d53ff87"
+fetched_at: "2026-11-30T14:55:53.164Z"
+sha256: "a66367280f3e3447756affb96bccb4e9cc3181f09311e36ed6c45537de06367f"
 ---
 
 # DBML Syntax — Core Database Markup
@@ -338,6 +338,7 @@ Ref {
 
 - `delete / update: cascade | restrict | set null | set default | no action`:
 define referential actions. Similar to `ON DELETE/UPDATE CASCADE/...` in SQL.
+- `note: 'string to add notes'`: add a metadata note to this relationship *(enrichment & visualization only — see [Relationship Notes](https://dbml.dbdiagram.io/syntax/enrichment-visualization#relationship-notes))*
 
 For the `color` setting on relationships, see [Colors](https://dbml.dbdiagram.io/syntax/enrichment-visualization#colors).
 

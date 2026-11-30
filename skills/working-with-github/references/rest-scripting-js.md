@@ -1,7 +1,7 @@
 ---
 source: "https://raw.githubusercontent.com/github/docs/main/content/rest/guides/scripting-with-the-rest-api-and-javascript.md"
-fetched_at: "2026-07-13T06:58:22.643Z"
-sha256: "aee71e0535f42390d4b0bd78aa2f902b601e9184c0cfd55447f3f04d44a04269"
+fetched_at: "2026-11-30T15:05:15.978Z"
+sha256: "fbfb2d5757c366bf53078221b10a2f9a1cf028156db8dd9159006f7321fa2fa2"
 ---
 
 ## About Octokit.js
@@ -49,7 +49,7 @@ If you want to use the API on behalf of an organization or another user, {% data
 Instead of importing `Octokit` from `octokit`, import `App`. In the following example, replace `APP_ID` with a reference to your app's ID. Replace `PRIVATE_KEY` with a reference to your app's private key. Replace `INSTALLATION_ID` with the ID of the installation of your app that you want to authenticate on behalf of. You can find your app's ID and generate a private key on the settings page for your app. For more information, see [AUTOTITLE](/apps/creating-github-apps/authenticating-with-a-github-app/managing-private-keys-for-github-apps). You can get an installation ID with the `GET /users/{username}/installation`, `GET /repos/{owner}/{repo}/installation`, or `GET /orgs/{org}/installation` endpoints. For more information, see [AUTOTITLE](/rest/apps/apps).{% ifversion ghes %} Replace `HOSTNAME` with the name of {% data variables.location.product_location %}.{% endif %}
 
 ```javascript copy
-import { App } from "octokit";
+import { App{% ifversion ghes %}, Octokit{% endif %} } from "octokit";
 
 const app = new App({
   appId: APP_ID,

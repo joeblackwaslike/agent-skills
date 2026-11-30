@@ -1,14 +1,20 @@
 ---
 source: "https://raw.githubusercontent.com/github/docs/main/content/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue.md"
-fetched_at: "2026-06-15T17:25:57.300Z"
-sha256: "2b6fe4f3881d8c7640e34bf8ee98b263fed82e4a0a1f038ab51fbf2c377daee8"
+fetched_at: "2026-11-30T15:05:15.978Z"
+sha256: "fc45ff39bad1eba83b2b0bca2911376118cfee973fdde89c90c357105c078506"
 ---
 
 ## About linked issues and pull requests
 
-You can link an issue to a pull request manually or using a supported keyword in the pull request description, that is, the summary text added by the author when they created the pull request.
+You can link up to 10 issues to a pull request and up to 10 pull requests to an issue manually or using a supported keyword in the pull request description, that is, the summary text added by the author when they created the pull request.
 
 When you link a pull request to the issue the pull request addresses, collaborators can see that someone is working on the issue.
+
+{% ifversion issue-statuses %}
+
+Linking a pull request can also move the issue's status to In progress or In review. For more information, see [AUTOTITLE](/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses#automatic-status-changes).
+
+{% endif %}
 
 When you merge a linked pull request into the **default branch** of a repository, its linked issue is automatically closed. For more information about the default branch, see [AUTOTITLE](/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch).
 

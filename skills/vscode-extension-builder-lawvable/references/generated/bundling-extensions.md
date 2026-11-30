@@ -1,8 +1,8 @@
 ---
 title: "Bundling Extensions"
 source: "https://code.visualstudio.com/api/working-with-extensions/bundling-extension"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "3e677bc9f37418c974ba034218cc37a00e9e6516bb738a263c3b95b2d25d0c62"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "84fe977b424512c08dfa088810ffa4dcf640d87bf1946621438de5546d7d8d22"
 ---
 
 # Bundling Extensions
@@ -208,7 +208,7 @@ If you configure `.vscode/tasks.json` the following way, you will get a separate
 }
 ```
 
-This watch tasks depends on the extension [connor4312.esbuild-problem-matchers](https://marketplace.visualstudio.com/items?itemName=connor4312.esbuild-problem-matchers) for problem matching that you need to install for the task to report problems in the problems view. This extension needs to be installed for the launch to complete.
+These watch tasks depend on the extension [connor4312.esbuild-problem-matchers](https://marketplace.visualstudio.com/items?itemName=connor4312.esbuild-problem-matchers) for problem matching that you need to install for the tasks to report problems in the problems view. This extension needs to be installed for the launch to complete.
 
 To not forget that, add a `.vscode/extensions.json` file to the workspace:
 
@@ -436,4 +436,4 @@ To address the warning, you should either:
 - [Continuous Integration](https://code.visualstudio.com/api/working-with-extensions/continuous-integration) - Learn how to run extension CI builds on Azure Pipelines.
 
  
- 11/18/2026
+ 11/25/2026

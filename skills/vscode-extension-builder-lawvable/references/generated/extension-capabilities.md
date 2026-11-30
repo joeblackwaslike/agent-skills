@@ -1,8 +1,8 @@
 ---
 title: "Extension Capabilities"
 source: "https://code.visualstudio.com/api/extension-capabilities/overview"
-fetched_at: "2026-11-23T14:03:48.286Z"
-sha256: "8760a332b28227b16aa14a1f4a9df406a45b0bbfef7142074d6e66de0bc7d933"
+fetched_at: "2026-11-30T14:56:05.968Z"
+sha256: "9fa3e196462e975dd89c2a144563bad4aef9383542a9f8b429037d0c250e9510"
 ---
 
 # Extension Capabilities
@@ -111,7 +111,7 @@ Some of these capabilities include:
 
 [Programmatic Language Features](https://code.visualstudio.com/api/language-extensions/overview#programmatic-language-features) add rich programming language support such as Hovers, Go to Definition, diagnostic errors, IntelliSense and CodeLens. These language features are exposed through the [vscode.languages.*](https://code.visualstudio.com/api/references/vscode-api#languages) API. An extension can either use these APIs directly, or write a Language Server and adapt it to VS Code using the VS Code [Language Server library](https://github.com/microsoft/vscode-languageserver-node).
 
-Although we provide a listing of [language features](https://code.visualstudio.com/api/language-extensions/programmatic-language-features) and their intended usage, nothing prevents you from using these API creatively. For example, CodeLens and Hovers are a great way to present additional information inline, while diagnostic errors can be used to highlight spelling or code style errors.
+Although we provide a listing of [language features](https://code.visualstudio.com/api/language-extensions/programmatic-language-features) and their intended usage, nothing prevents you from using these APIs creatively. For example, CodeLens and Hovers are a great way to present additional information inline, while diagnostic errors can be used to highlight spelling or code style errors.
 
 **Extension Ideas**
 
@@ -188,4 +188,4 @@ A custom style sheet provided by users or extensions would work against the DOM 
 Instead, VS Code aims to provide a well-designed extension API supporting UI customizations. The API is documented, comes with tooling and samples, and is kept stable across all upcoming releases of VS Code.
 
  
- 11/18/2026
+ 11/25/2026

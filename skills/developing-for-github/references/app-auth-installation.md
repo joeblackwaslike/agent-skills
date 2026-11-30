@@ -1,7 +1,7 @@
 ---
 source: "https://raw.githubusercontent.com/github/docs/main/content/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation.md"
-fetched_at: "2026-07-20T06:45:20.604Z"
-sha256: "6a02af896a33cd535f1bc7c719a6ac5f7948670e61d620416da9a09376da28ee"
+fetched_at: "2026-11-30T14:55:53.379Z"
+sha256: "8822f48928561e22852f26678db8fe9c6320ceb37321bbc5e5c3ed3e7795e7cc"
 ---
 
 ## About authentication as a {% data variables.product.prodname_github_app %} installation
@@ -123,7 +123,7 @@ The Octokit.js SDK also passes a pre-authenticated `octokit` instance to webhook
 1. Use an `app.webhooks.*` method to handle webhook events. For more information, see [the Octokit.js README's Webhooks section](https://github.com/octokit/octokit.js#webhooks). For example, to create a comment on an issue when the issue is opened:
 
    ```javascript
-   app.webhooks.on("issues.opened", ({ octokit, payload }) => {
+   app.webhooks.on("issues.opened", async ({ octokit, payload }) => {
      await octokit.request("POST /repos/{owner}/{repo}/issues/{issue_number}/comments", {
          owner: payload.repository.owner.login,
          repo: payload.repository.name,

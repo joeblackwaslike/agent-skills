@@ -1,7 +1,7 @@
 ---
 source: "https://raw.githubusercontent.com/github/docs/main/content/rest/using-the-rest-api/getting-started-with-the-rest-api.md"
-fetched_at: "2026-09-28T10:42:53.812Z"
-sha256: "21aa4e0573a5ec3d293f33e9bdf477a853187204d6c7d32b1d0b3a56f2012769"
+fetched_at: "2026-11-30T15:05:15.978Z"
+sha256: "d2c9b5a1351a2b91bcfe75c2c9db29536ddaafa6f7c41a88db1ff64b1e122f61"
 ---
 
 ## Introduction
@@ -610,7 +610,7 @@ try {
     per_page: 2,
   });
 
-  const titleAndAuthor = result.data.map(issue => {title: issue.title, authorID: issue.user.id})
+  const titleAndAuthor = result.data.map(issue => ({ title: issue.title, authorID: issue.user.id }))
 
   console.log(titleAndAuthor)
 
