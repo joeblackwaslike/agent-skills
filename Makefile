@@ -39,7 +39,7 @@ update-working-with-cursor: ## Update working-with-cursor references
 	node parked/working-with-cursor/scripts/update_docs.js
 
 update-working-with-pieces: ## Update working-with-pieces references (resources, MCP tools, LTM prompts, versions)
-	node parked/working-with-pieces/scripts/update.js
+	node skills/working-with-pieces/scripts/update.js
 
 update-working-with-github-actions: ## Update working-with-github-actions references (GitHub docs + action versions)
 	node skills/working-with-github-actions/scripts/update_docs.js

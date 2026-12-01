@@ -15,6 +15,7 @@ For repo conventions and the curated entry points, see [AGENTS.md](AGENTS.md) �
 | `developing-codex-plugins` | Creating, modifying, testing, or releasing Codex plugins |
 | `working-with-gemini` | Working with Gemini CLI or Antigravity CLI — extensions, skills, hooks, configuration |
 | `developing-gemini-plugins` | Creating, modifying, testing, or releasing Gemini CLI extensions or Antigravity plugins |
+| `working-with-pieces` | Working with Pieces OS, Desktop, CLI, IDE/browser/Obsidian plugins, MCP server, long-term memory, TypeScript or Python SDKs |
 | `multi-provider-plugins` | Making a plugin compatible with multiple AI coding assistants (Claude Code, Codex, Gemini, OpenCode, etc.) |
 | `web` | Any web search, URL fetching, or multi-source research task |
 | `recovering-session-context` | Reconstructing prior sessions from transcripts — resuming after an interruption or compaction, or auditing recent days for unanswered questions, dropped threads, and partial work |

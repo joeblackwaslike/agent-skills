@@ -59,6 +59,7 @@ Skills, grouped by what you're doing. Invoke by name — `skill("working-with-gi
 | `working-with-claude-code` | Claude Code CLI, plugins, hooks, MCP, skills, configuration |
 | `working-with-codex` | Codex CLI, plugins, skills, hooks, configuration |
 | `working-with-gemini` | Gemini CLI and Antigravity — extensions, skills, hooks, GEMINI.md |
+| `working-with-pieces` | Pieces OS, Desktop, CLI, editor plugins, MCP server, long-term memory, TS/Python SDKs |
 
 ### Building plugins
 
@@ -115,5 +116,5 @@ Skills, grouped by what you're doing. Invoke by name — `skill("working-with-gi
 
 These directories sit outside `skills/`, so no plugin manifest ships them and the weekly doc update skips them.
 
-- `parked/` holds skills that work but have no clear place yet: `devcontainers`, `working-with-serena`, `working-with-zsh`, `working-with-bash`, `working-with-pieces`, `working-with-dolt`, `working-with-opencode`, `working-with-cursor`, `developing-opencode-plugins`, `developing-cursor-plugins`. To bring one back, `git mv parked/<name> skills/<name>`, point its `update-<name>` Makefile target back at `skills/<name>`, and restore its registry rows in `README.md`, `SKILLS.md`, `GEMINI.md` and `AGENTS.md` (the rows removed in commit `ad321c30` show the old wording).
+- `parked/` holds skills that work but have no clear place yet: `devcontainers`, `working-with-serena`, `working-with-zsh`, `working-with-bash`, `working-with-dolt`, `working-with-opencode`, `working-with-cursor`, `developing-opencode-plugins`, `developing-cursor-plugins`. To bring one back, `git mv parked/<name> skills/<name>`, point its `update-<name>` Makefile target back at `skills/<name>`, and restore its registry rows in `README.md`, `SKILLS.md`, `GEMINI.md` and `AGENTS.md` (the rows removed in commit `ad321c30` show the old wording).
 - `archive/` holds skills due to be replaced by official ones: `working-with-vercel`, `working-with-vercel-api`, `working-with-vercel-ai-sdk`. Restore one the same way, from `archive/` instead of `parked/`.
