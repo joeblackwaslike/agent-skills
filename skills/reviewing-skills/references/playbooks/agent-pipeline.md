@@ -13,10 +13,10 @@ What follows is what a skill author gets wrong that those do not catch.
 
 ## What to check
 
-The pipeline reviewer template covers the basics (a named model per role, named handoff files, a fixed verdict vocabulary, round caps, scoped re-review, workers that do not dispatch, anchoring); read [pipeline.md](../reviewer-templates/pipeline.md) for them. This playbook adds only what it does not:
+The pipeline reviewer template covers the basics (a named model per role, named handoff files, a fixed verdict vocabulary, round caps, scoped re-review, workers that do not dispatch, MUSTs that nothing enforces, anchoring); read [pipeline.md](../reviewer-templates/pipeline.md) for them. This playbook adds only what it does not, including the wording to propose for an unenforced MUST:
 
 - **Templates are self-contained.** The template is the child's whole instruction. Check that every placeholder is defined and filled by the parent, and that nothing in it says "as discussed" or refers to a file the child is not given.
-- **Read-only is enforced where it can be.** If a role should not edit files, the strongest control is the agent type's tool list. A prompt rule alone is weak, and the skill should say how the parent checks afterwards (a `git status` after the child returns).
+- **Every MUST on a child is enforced or checked outside the prompt.** "The reviewer MUST NOT edit files" and "MUST run the check for each claim" are only requests until something backs them. The strongest control for a read-only role is the agent type's tool list, but a tool list that includes Bash can still write, so the parent checks afterwards anyway. For the rest, the skill names how the parent verifies afterwards (a `git status` after the child returns, a required output line the parent greps for, a script that refuses a report without it). Wrong: `The reviewer MUST run rg for every version it cites.` Right: the same sentence, plus `Each cited version carries its rg command in findings.md; the parent reruns each command and rejects a finding whose output differs.` A line the worker writes is a claim, not proof it ran, so the check belongs to the parent.
 - **Fallbacks are stated.** What happens on a platform with no subagent tool, or when a dispatch fails? An unstated fallback becomes improvisation.
 - **Disagreement has a rule.** Two children contradict each other. The skill says who resolves it, and from what evidence.
 - **Escalation is a count or a named action,** never "ask the user" for work the parent could finish.
