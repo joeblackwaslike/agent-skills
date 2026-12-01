@@ -70,7 +70,7 @@ Some examples live under `parked/` or `archive/`. They no longer ship or auto-up
 - **llms.txt fetch** — [`skills/working-with-claude-code/`](../working-with-claude-code/) ([`scripts/update_docs.js`](../working-with-claude-code/scripts/update_docs.js))
 - **Curated list + HTML→Markdown + manifest (ESM)** — [`parked/devcontainers/`](../../parked/devcontainers/) ([`scripts/update.js`](../../parked/devcontainers/scripts/update.js))
 - **`developing-X` shape (workflow skill)** — [`skills/developing-claude-code-plugins/`](../developing-claude-code-plugins/)
-- **Freshness exception (merged upstreams, hand-curated)** — [`parked/working-with-pieces/`](../../parked/working-with-pieces/)
+- **Freshness exception (merged upstreams, hand-curated)** — [`skills/working-with-pieces/`](../../skills/working-with-pieces/)
 - **Shared freshness helper** — [`scripts/lib/doc-frontmatter.cjs`](../../scripts/lib/doc-frontmatter.cjs)
 
 ## Cross-references
