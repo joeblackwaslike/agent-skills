@@ -20,7 +20,7 @@ Hunt for these defect classes. Each line gives the class and a generic example o
 - No fixed verdict vocabulary. Example: a reviewer ends with free prose, so the parent cannot branch on the result.
 - A loop with no round cap, or a cap with no stated breaker. Example: "repeat until the reviewer is satisfied".
 - A re-review that rereads everything instead of only the fixed items.
-- A MUST or MUST NOT on a worker that nothing enforces or checks. Example: "the reviewer must not edit files" with no tool restriction and no check by the parent afterwards, or "must run the check for every claim" with no required evidence line in its output.
+- A MUST or MUST NOT (or "never", "always", "do not") on a worker that nothing enforces or checks. Example: "the reviewer must not edit files" with no tool restriction and no check by the parent afterwards, or "must run the check for every claim" with no required evidence line in its output.
 - No escalation rule. Example: a worker is blocked and nothing says who decides next.
 - A worker allowed to dispatch further agents, so results are orphaned when its turn ends.
 - A parent that ends its turn waiting on running children instead of collecting them.
