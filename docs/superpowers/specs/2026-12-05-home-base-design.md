@@ -95,7 +95,8 @@ The server refreshes itself two ways. A GitHub webhook calls its ingest endpoint
 ### Writers
 
 - **GitHub:** webhook plus on-read refresh. No session needed.
-- **Local facts** (beads, agent activity, spec and plan status): the `homebase push` command, called from hooks or by the agent, posts to the server's ingest endpoint with a bearer token.
+- **Beads:** the hosted server cannot reach the Dolt database on the owner's Mac, so a local sync process pushes the changes. `bd` 1.3.1 has a durable, ordered events journal (`bd events`, enabled with `bd config set events-journal true`) that records every committed issue mutation, and `bd list --json` returns issue id, title, status, priority, owner, dependency counts and timestamps. `homebase beads-sync` runs as a launchd job. It reads journal events since its saved cursor, fetches the changed issues as JSON, and posts them to the ingest endpoint in batches. If the journal is off or the cursor is lost, it falls back to a full `bd list --json` snapshot. The journal's retention floor is 7 days, so a gap longer than that also triggers the full snapshot. When the Mac is asleep, beads facts keep their last value and show their age. Raw `bd sql` writes bypass the journal, so the periodic full snapshot (every 10 minutes) catches them.
+- **Other local facts** (agent activity, spec and plan status): the `homebase push` command, called from hooks or by the agent, posts to the server's ingest endpoint with a bearer token.
 - **Ping:** only a live Claude session can write it, because `write_db` is an Artifact tool action. A shell hook cannot call it. Instead, a PostToolUse hook on `git push` and `gh pr merge` injects an instruction into the running agent ("write the ping for <slug>"), and the skill's refresh step does the same write. The agent finds the slug and artifact URL in a `.homebase.json` file at the repo root, which `homebase init` creates. With no session, the page is 30 seconds behind, and that is acceptable.
 
 ### Page behavior
@@ -141,8 +142,8 @@ Skill tests (E2) are handled in the plan, not here: the skill gets pressure scen
 
 ## Phases
 
-1. Server, CLI, shell, GitHub source, ping, snapshot fallback, verification gate, skill v2. This replaces `project-artifact` for software projects.
-2. Beads and spec/plan sources, last-seen diff, hub page.
+1. Server, CLI, shell, GitHub source, beads sync, ping, snapshot fallback, verification gate, skill v2. This replaces `project-artifact` for software projects.
+2. Spec and plan sources, last-seen diff, hub page.
 3. Usage events, profile proposals, comment handling.
 
 Each phase ships as its own PR sequence under the `/self-review` and `/pr-loop` flow.
