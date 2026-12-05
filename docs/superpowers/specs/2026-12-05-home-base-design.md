@@ -98,6 +98,7 @@ The server refreshes itself two ways. A GitHub webhook calls its ingest endpoint
 
 - **GitHub:** webhook plus on-read refresh. No session needed.
 - **Beads:** the hosted server cannot reach the Dolt database on the owner's Mac, so a local sync process pushes the changes. `bd` 1.3.1 has a durable, ordered events journal (`bd events`, enabled with `bd config set events-journal true`) that records every committed issue mutation, and `bd list --json` returns issue id, title, status, priority, owner, dependency counts and timestamps. `homebase beads-sync` runs as a launchd job. It reads journal events since its saved cursor, fetches the changed issues as JSON, and posts them to the ingest endpoint in batches. If the journal is off or the cursor is lost, it falls back to a full `bd list --json` snapshot. The journal's retention floor is 7 days, so a gap longer than that also triggers the full snapshot. When the Mac is asleep, beads facts keep their last value and show their age. Raw `bd sql` writes bypass the journal, so the periodic full snapshot (every 10 minutes) catches them.
+- **Claude-mem:** the claude-mem worker on the owner's Mac serves a local HTTP API (checked on 2026-12-05: `localhost:37777`, with a project-scoped search that returns observations and session summaries). `homebase mem-sync` reads decisions and session summaries for the project's repos and posts them to the ingest endpoint, so the page can show a "decisions and discoveries" section. Memory is private by default. Only observation types on an allowlist in the profile (decisions and session summaries to start) are sent, each is truncated, and the owner approves the allowlist during `homebase init`. Like beads, it updates only while the Mac is awake. The skill also reads claude-mem directly when it builds or refreshes a page, to find prior decisions about the project.
 - **Other local facts** (agent activity, spec and plan status): the `homebase push` command, called from hooks or by the agent, posts to the server's ingest endpoint with a bearer token.
 - **Ping:** only a live Claude session can write it, because `write_db` is an Artifact tool action. A shell hook cannot call it. Instead, a PostToolUse hook on `git push` and `gh pr merge` injects an instruction into the running agent ("write the ping for <slug>"), and the skill's refresh step does the same write. The agent finds the slug and artifact URL in a `.homebase.json` file at the repo root, which `homebase init` creates. With no session, the page is 30 seconds behind, and that is acceptable.
 
@@ -145,7 +146,7 @@ Skill tests (E2) are handled in the plan, not here: the skill gets pressure scen
 ## Phases
 
 1. Server, CLI, shell, GitHub source, beads sync, ping, snapshot fallback, verification gate, skill v2. This replaces `project-artifact` for software projects.
-2. Spec and plan sources, last-seen diff, hub page.
+2. Spec and plan sources, claude-mem sync, last-seen diff, hub page.
 3. Usage events, profile proposals, comment handling.
 
 Each phase ships as its own PR sequence under the `/self-review` and `/pr-loop` flow.
@@ -167,6 +168,8 @@ Each phase ships as its own PR sequence under the `/self-review` and `/pr-loop` 
 - The 30-second poll floor is accepted. Faster updates come from the ping only.
 
 ## Open questions
+
+- Claude-mem observations can contain code, paths and secrets pasted into a session. The allowlist and truncation limit what leaves the machine, but whether the worker's search API supports filtering by observation type is unverified and decides how the filter is built.
 
 - What should evolve first? The owner has not said yet. The design assumes usage-driven section changes and defers the rest.
 - Can a scheduled cloud agent write the artifact database? If it can, the ping no longer needs an open session. Untested.
