@@ -3,7 +3,7 @@
 Date: 2026-12-05
 Status: draft for review
 
-Home Base is a successor to the `project-artifact` skill. It publishes a project status page that stays current without anyone asking for a refresh, fits itself to the project it describes, and changes its own shape as the project changes.
+Home Base, invoked as `/home-base`, replaces the `project-artifact` skill. It publishes a project status page that stays current without anyone asking for a refresh, fits itself to the project it describes, and changes its own shape as the project changes.
 
 ## Why
 
@@ -71,7 +71,7 @@ This works only when the page is opened in the Claude desktop app. The owner cho
 
 | Part | Where it lives | Job |
 |---|---|---|
-| `home-base` skill | `agent-skills/skills/home-base` | Interviews for the profile, generates the shell, publishes, verifies, writes pings, reads usage and proposes profile changes |
+| `/home-base` skill | `agent-skills/skills/home-base` | Interviews for the profile, generates the shell, publishes, verifies, writes pings, reads usage and proposes profile changes |
 | `homebase` package | its own repo, scaffolded with spinup-ts, published to npm | A CLI plus the server it deploys |
 | Server | Vercel, one deployment per owner | MCP endpoint, GitHub webhook ingest, cache |
 | Page shell | generated HTML in the Artifact | Renders a project model, shows ages, falls back to a snapshot |
