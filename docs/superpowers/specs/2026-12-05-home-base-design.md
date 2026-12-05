@@ -3,7 +3,9 @@
 Date: 2026-12-05
 Status: draft for review
 
-Home Base, invoked as `/home-base`, replaces the `project-artifact` skill. It publishes a project status page that stays current without anyone asking for a refresh, fits itself to the project it describes, and changes its own shape as the project changes.
+Home Base, invoked as `/home-base`, replaces the `project-artifact` skill. It is a live home page for a project, and a status report is only part of it. One page pulls together the project's pull requests, reviews and CI, its beads tasks, its specs and plans, and what the agents are doing now. It also holds the things only a person or an agent knows: success criteria, risks, what is waiting on whom.
+
+The page stays current without anyone asking for a refresh. It tells each viewer what changed since they last looked, takes feedback through comments, fits itself to the project it describes, and changes its own shape as the project changes, with the owner approving each change. A small hosted server and a CLI, both published as the `homebase` package, feed it.
 
 ## Why
 
